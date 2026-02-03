@@ -1,0 +1,10 @@
+name: demo_app
+description: Demo app that uses aero framework
+version: 0.1.0
+publish_to: none
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  aero:
+    path: ../framework
